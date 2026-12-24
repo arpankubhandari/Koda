@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Koda</string>
+    <string name="error_open">Failed to load %1$s</string>
+    <string name="error_retry">Press OK to retry</string>
+</resources>
