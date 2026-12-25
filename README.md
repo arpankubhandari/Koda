@@ -6,6 +6,8 @@
 
 **An unofficial Apple Music player for Android TV.**
 
+**[Download latest apk](https://github.com/arpankubhandari/Koda/releases/latest)**
+
 ![Platform](https://img.shields.io/badge/platform-Android%20TV%20%7C%20Google%20TV-3ddc84)
 ![Android](https://img.shields.io/badge/Android-9%2B-blue)
 [![License: MIT](https://img.shields.io/badge/license-MIT-333)](LICENSE)
