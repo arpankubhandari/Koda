@@ -90,6 +90,17 @@ JAVA_HOME = /path/to/jdk
 TV        = 192.168.1.50:5555
 ```
 
+
+## Install
+
+1. Download `koda.apk` from he [latest release](https://github.com/arpankubhandari/Koda/releases/latest).
+2. On your TV: **Settings → Device Preferences → About** → click **Build** 7 times, then turn on **USB Debugging** in **Developer Options**.
+3. On computer:
+```sh
+adb connect <TV-IP>:5555
+adb install koda.apk
+```
+
 ## Documentation
 
 - [Remote controls](docs/usage.md)
