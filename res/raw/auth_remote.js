@@ -7,6 +7,7 @@
     de: '↑ ↓  auswählen   ·   OK  eingeben oder drücken   ·   Zurück  abbrechen',
     es: '↑ ↓  elegir   ·   OK  escribir o presionar   ·   Atrás  cancelar',
     fr: '↑ ↓  choisir   ·   OK  écrire ou valider   ·   Retour  annuler',
+    it: '↑ ↓  scegli   ·   OK  scrivi o premi   ·   Indietro  annulla',
     pt: '↑ ↓  escolher   ·   OK  digitar ou pressionar   ·   Voltar  cancelar',
     ru: '↑ ↓  выбрать   ·   OK  ввести или нажать   ·   Назад  отмена',
     hi: '↑ ↓  चुनें   ·   OK  टाइप करें या दबाएँ   ·   वापस जाएँ  रद्द करें',
