@@ -65,7 +65,7 @@ Koda brings Apple Music to Android TV in a D-pad friendly interface by wrapping 
 - D-pad friendly interface for navigation
 - Now playing with synced lyrics
 - Background playback 
-- English, German, Spanish, French, Portuguese, Russian, Hindi, Japanese and Simplified Chinese
+- English, German, Spanish, French, Italian, Portuguese, Russian, Hindi, Japanese and Simplified Chinese
 
 ## Requirements
 
